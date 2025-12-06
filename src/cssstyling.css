@@ -1,0 +1,11 @@
+.head{
+    color: yellow;
+    text-align: center;
+}
+
+button{
+    color: red;
+    padding: 25px;
+    margin: 20px;
+    margin-left: 200px;
+}

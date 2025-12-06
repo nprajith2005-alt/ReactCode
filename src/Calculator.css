@@ -1,0 +1,30 @@
+.calculator {
+  max-width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-section input {
+  margin: 5px;
+  padding: 8px;
+  width: 100px;
+}
+
+.button-section button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.result-section {
+  margin-top: 15px;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
